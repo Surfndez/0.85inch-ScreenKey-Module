@@ -1,0 +1,6 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.flashType": "UART",
+  "idf.portWin": "COM39",
+  "idf.currentSetup": "D:/Espressif/frameworks/esp-idf-v5.5.2/"
+}
